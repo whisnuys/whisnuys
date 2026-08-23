@@ -65,28 +65,6 @@ Developer who ships production apps end-to-end — from architecture to deployme
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
----
-
-### 🚀 Selected Projects
-
-**[HMIS — Hospital Management System](#)**
-Led a 4-person team building EMR, pharmacy, billing & kiosk modules for a Type C-B hospital.
-`NestJS` `Next.js` `Flutter` `PostgreSQL`
-
-**[Mobile POS with ML Forecasting — Thesis](#)**
-Flutter POS with sales forecasting via Ensemble Least Square (Ridge Regression + Random Forest). Strong UAT results.
-`Flutter` `Python` `scikit-learn`
-
-**[Seeker Adventure — FastAPI + Multi-gateway Payments](#)**
-Deployed to VPS with Google OAuth, Stripe, Billplz & Bayarcash.
-`FastAPI` `MongoDB` `Python`
-
-**[Gulma — Books & Creative Arts Platform](#)** *(WIP)*
-Social + commerce platform, 2-person team. Three-month phased rollout.
-`Next.js` `FastAPI` `PostgreSQL`
-
----
-
 <div align="center">
 
 📬 Open to opportunities &nbsp;·&nbsp; 🌐 [whisnuys.com](https://whisnuys.com)
