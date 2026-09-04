@@ -10,10 +10,6 @@
 
 ---
 
-Developer who ships production apps end-to-end — from architecture to deployment. I build with AI as part of the core workflow, not as an afterthought. Currently expanding into Cloud DevOps and SAP ecosystems while leading full-stack projects in web and mobile.
-
----
-
 ### 🔭 Current Focus
 
 | | |
