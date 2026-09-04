@@ -2,7 +2,7 @@
 
 # Hey, I'm Whisnu 👋
 
-**Full-Stack · Mobile · Cloud DevOps · AI-Native Engineer · Indonesia 🇮🇩**
+**Software Engineer · Cloud DevOps · AI/ML · Indonesia 🇮🇩**
 
 🌐 [whisnuys.com](https://whisnuys.com)
 
