@@ -14,8 +14,8 @@
 
 | | |
 |---|---|
-| 🏗 **Building** | Gulma — books & creative arts platform |
-| 📖 **Learning** | SAP · Cloud DevOps · Go |
+| 🏗 **Building** | Pandumu — a peer-to-peer travel ecosystem [web app](https://pandumu.com/) |
+| 📖 **Learning** | SAP · Cloud DevOps · Security Analyst |
 | 🤖 **Practicing** | AI-native development workflows |
 | 💼 **Open to** | Full-time & freelance roles |
 
