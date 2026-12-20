@@ -14,7 +14,7 @@
 
 | | |
 |---|---|
-| 🏗 **Building** | Pandumu — a peer-to-peer travel ecosystem -> [Work in Progress](https://pandumu.com/) |
+| 🏗 **Building** | ThreatLens - Make the internet safer by making cyber threats understandable to everyone |
 | 📖 **Learning** | SAP · Cloud DevOps · Security Analyst |
 | 🤖 **Practicing** | AI-native development workflows |
 | 💼 **Open to** | Full-time & freelance roles |
